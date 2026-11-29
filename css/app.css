@@ -1,0 +1,319 @@
+/* Django Girls - community features (app.css) */
+
+/* ---------- Extra form controls ---------- */
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 15px;
+    color: var(--ink);
+    background: var(--white);
+}
+
+.form-group textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.form-group textarea:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px var(--primary-soft);
+}
+
+.form-group input:disabled {
+    background: var(--bg);
+    color: var(--muted);
+    cursor: not-allowed;
+}
+
+.auth-card-wide {
+    max-width: 560px;
+}
+
+.auth-card-xl {
+    max-width: 760px;
+}
+
+/* ---------- Choice fields (radio cards and interest chips) ---------- */
+.choice-field {
+    border: 0;
+    margin: 0 0 20px;
+    padding: 0;
+    min-width: 0;
+}
+
+.choice-field legend {
+    padding: 0;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--ink);
+}
+
+.field-hint {
+    margin: 0 0 10px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.type-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.type-card {
+    position: relative;
+    display: block;
+    cursor: pointer;
+}
+
+.type-card input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.type-body {
+    display: block;
+    height: 100%;
+    padding: 14px 16px;
+    border: 2px solid var(--line);
+    border-radius: 10px;
+    background: var(--white);
+    transition: border-color 0.15s, background 0.15s;
+}
+
+.type-body strong {
+    display: block;
+    color: var(--ink);
+}
+
+.type-body small {
+    display: block;
+    margin-top: 4px;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.type-card input:checked + .type-body {
+    border-color: var(--primary);
+    background: var(--primary-soft);
+}
+
+.type-card input:focus-visible + .type-body {
+    outline: 3px solid var(--primary-soft);
+    outline-offset: 2px;
+}
+
+.chip-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.chip {
+    position: relative;
+    cursor: pointer;
+}
+
+.chip input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.chip span {
+    display: inline-block;
+    padding: 8px 16px;
+    border: 1px solid #d1d5db;
+    border-radius: 999px;
+    background: var(--white);
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--ink);
+    transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.chip:hover span {
+    border-color: var(--primary);
+}
+
+.chip input:checked + span {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: var(--white);
+}
+
+.chip input:focus-visible + span {
+    outline: 3px solid var(--primary-soft);
+    outline-offset: 2px;
+}
+
+/* ---------- Avatars ---------- */
+.avatar {
+    display: block;
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+    border: 3px solid var(--white);
+    box-shadow: var(--shadow);
+    background: var(--primary-soft);
+}
+
+.avatar-sm {
+    width: 56px;
+    height: 56px;
+}
+
+.avatar-initial {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--primary);
+    color: var(--white);
+    font-size: 38px;
+    font-weight: 700;
+}
+
+.avatar-sm.avatar-initial {
+    font-size: 22px;
+}
+
+/* ---------- Profile page ---------- */
+.profile-hero {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    max-width: 760px;
+    margin: 0 auto 24px;
+    padding: 28px;
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+}
+
+.profile-info h1 {
+    margin: 0 0 6px;
+    font-size: 26px;
+    color: var(--ink);
+}
+
+.profile-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 6px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.profile-email {
+    margin: 0;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.profile-bio {
+    margin: 12px 0 0;
+    white-space: pre-line;
+}
+
+.badge {
+    display: inline-block;
+    padding: 3px 12px;
+    border-radius: 999px;
+    background: var(--primary-soft);
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+}
+
+.badge-admin {
+    background: var(--primary);
+    color: var(--white);
+}
+
+.tag-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 12px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.tag {
+    padding: 4px 12px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--bg);
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink);
+}
+
+.tag-empty {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* ---------- Picture upload ---------- */
+.upload-box {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 14px;
+    border: 1px dashed #cbd5e1;
+    border-radius: 10px;
+    background: var(--bg);
+}
+
+.upload-box input[type="file"] {
+    max-width: 100%;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.check-line {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 640px) {
+    .profile-hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profile-meta,
+    .tag-list {
+        justify-content: center;
+    }
+
+    .type-options {
+        grid-template-columns: 1fr;
+    }
+
+    .upload-box {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

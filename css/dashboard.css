@@ -1,0 +1,314 @@
+/* Django Girls - dashboard (dashboard.css) */
+
+/* ---------- Welcome banner ---------- */
+.dash-hero {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.dash-hero .avatar {
+    border-color: rgba(255, 255, 255, 0.9);
+}
+
+.dash-hero .avatar-initial {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.dash-hero-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.dash-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.dash-welcome .btn {
+    margin: 0;
+    padding: 9px 20px;
+    font-size: 14px;
+    background: var(--white);
+    border-color: var(--white);
+    color: var(--primary);
+}
+
+.dash-welcome .btn:hover {
+    background: var(--primary-soft);
+    border-color: var(--primary-soft);
+}
+
+.dash-welcome .btn-outline {
+    background: transparent;
+    border-color: rgba(255, 255, 255, 0.7);
+    color: var(--white);
+}
+
+.dash-welcome .btn-outline:hover {
+    background: rgba(255, 255, 255, 0.14);
+    border-color: var(--white);
+}
+
+/* ---------- Stat cards ---------- */
+.dash-stats-4 {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.stat-link {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+    transition: box-shadow 0.15s, transform 0.15s;
+}
+
+.stat-link:hover {
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-2px);
+}
+
+.stat-note {
+    display: block;
+    margin-top: 2px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* ---------- Panels ---------- */
+.dash-grid-even {
+    grid-template-columns: 1fr 1fr;
+}
+
+.panel-title-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.panel-link {
+    display: inline-block;
+    margin-top: 14px;
+    color: var(--primary);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.panel-link:hover {
+    text-decoration: underline;
+}
+
+.muted-text {
+    margin: 0 0 14px;
+    color: var(--muted);
+    font-size: 15px;
+}
+
+.mini-heading {
+    margin: 22px 0 6px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+/* ---------- Compact lists ---------- */
+.mini-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.mini-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.mini-item:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+}
+
+.mini-item:first-child {
+    padding-top: 0;
+}
+
+.mini-date {
+    flex: 0 0 52px;
+    height: 56px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: var(--primary-soft);
+    color: var(--primary);
+}
+
+.mini-date .event-month {
+    font-size: 11px;
+}
+
+.mini-day {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.mini-body {
+    flex: 1;
+    min-width: 0;
+}
+
+.mini-title {
+    display: block;
+    color: var(--ink);
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.mini-title:hover {
+    color: var(--primary);
+}
+
+.mini-meta {
+    display: block;
+    margin-top: 2px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.mini-tags {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    margin-top: 6px;
+}
+
+.mini-tags .badge,
+.mini-tags .tag {
+    font-size: 11px;
+    padding: 2px 10px;
+}
+
+/* ---------- Progress and checklist ---------- */
+.dash-progress-top {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.dash-progress-top strong {
+    font-size: 30px;
+    color: var(--primary);
+}
+
+.dash-progress-top span {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.checklist {
+    margin: 14px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.checklist li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 7px 0;
+    font-size: 15px;
+}
+
+.checklist a {
+    color: var(--ink);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.checklist a:hover {
+    color: var(--primary);
+    text-decoration: underline;
+}
+
+.checklist li.done span:last-child {
+    color: var(--muted);
+    text-decoration: line-through;
+}
+
+.check-icon {
+    flex: 0 0 22px;
+    width: 22px;
+    height: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #cbd5e1;
+    border-radius: 50%;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--white);
+}
+
+.checklist li.done .check-icon {
+    background: var(--primary);
+    border-color: var(--primary);
+}
+
+.all-done {
+    margin: 14px 0 0;
+    color: var(--primary);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.dash-alert {
+    margin-bottom: 20px;
+}
+
+.dash-alert a {
+    font-weight: 700;
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 900px) {
+    .dash-stats-4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 760px) {
+    .dash-grid-even {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .dash-hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .dash-actions {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .dash-stats-4 {
+        grid-template-columns: 1fr;
+    }
+}
