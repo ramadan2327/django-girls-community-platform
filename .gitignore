@@ -1,0 +1,11 @@
+# Local settings that hold real passwords
+config.php
+
+# Pictures members upload
+uploads/avatars/*
+
+# Logs and editor files
+*.log
+.vscode/
+.DS_Store
+Thumbs.db

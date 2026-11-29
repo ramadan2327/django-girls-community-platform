@@ -1,0 +1,8 @@
+# Do not list the contents of folders
+Options -Indexes
+
+# Friendly page for addresses that do not exist
+ErrorDocument 404 /auth-system/404.php
+
+# Hide the server version from visitors
+ServerSignature Off
