@@ -1,0 +1,2 @@
+# These files are loaded by PHP only. Nobody should open them in a browser.
+Require all denied
