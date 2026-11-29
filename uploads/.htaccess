@@ -1,0 +1,7 @@
+# Do not list uploaded files
+Options -Indexes
+
+# Never run scripts from the uploads folder, even if one got in
+<FilesMatch "\.(php|phtml|phar|php3|php4|php5|php7|php8)$">
+    Require all denied
+</FilesMatch>
