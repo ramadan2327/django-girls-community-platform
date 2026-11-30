@@ -6,7 +6,7 @@ It helps a community that teaches women to code manage its members, events, lear
 
 > This is a student project. It is not affiliated with or endorsed by Django Girls. The Django Girls logo is used for coursework purposes only and belongs to its owners.
 
-**Live system:** (add the link here)
+**Live system:** [https://djangogirls.whf.bz](https://djangogirls.whf.bz)
 
 ## Features
 
@@ -82,6 +82,16 @@ auth-system/
 └── database/auth_system.sql                       Tables and sample content
 ```
 
-## Author
+## Group
 
-Group D, BSc Information Technology, Semester 5.
+**Group name:** [Group D BSEM02]
+
+| Member | Student ID |
+|---|---|
+| Arthakusie Ramadan Bangura | 905005138 |
+| Mohamed L. Shaw | 905004655 |
+| Sallieu Osman Joseph Kamara | 905004442 |
+
+
+BSc Information Technology, Semester 5, Limkokwing University of Creative Technology, Sierra Leone.
+Module: DCOMP207 Web Programming. Examiner: Oluwatosin B. Ayorinde.
